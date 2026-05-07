@@ -1,0 +1,46 @@
+{
+  "name": "vscode-copy-path-with-line",
+  "displayName": "Copy Path with Line",
+  "description": "Copy relative file path with selected line numbers",
+  "version": "0.0.1",
+  "publisher": "sunzhiyueaa",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copyPathWithLine.copy",
+        "title": "Copy Relative Path with Line"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "copyPathWithLine.copy",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "copyPathWithLine.copy",
+          "group": "9_cutcopypaste"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0"
+  }
+}
