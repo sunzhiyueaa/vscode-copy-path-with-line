@@ -16,7 +16,7 @@
     "commands": [
       {
         "command": "copyPathWithLine.copy",
-        "title": "Copy Relative Path with Line"
+        "title": "复制路径和行号"
       }
     ],
     "keybindings": [
